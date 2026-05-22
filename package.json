@@ -1,0 +1,33 @@
+{
+	"name": "paygui",
+	"private": true,
+	"version": "0.0.1",
+	"type": "module",
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"prepare": "svelte-kit sync || echo ''"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-static": "^3.0.10",
+		"@sveltejs/kit": "^2.47.1",
+		"@sveltejs/vite-plugin-svelte": "^6.2.1",
+		"@tailwindcss/forms": "^0.5.10",
+		"@tailwindcss/typography": "^0.5.19",
+		"@tailwindcss/vite": "^4.1.14",
+		"svelte": "^5.41.0",
+		"tailwindcss": "^4.1.14",
+		"vite": "^7.1.10"
+	},
+	"dependencies": {
+		"ethers": "^6.15.0",
+		"flowbite": "^3.1.2",
+		"flowbite-svelte": "^1.27.0",
+		"flowbite-svelte-icons": "^3.0.0",
+		"js-confetti": "^0.13.1",
+		"jsencrypt": "^3.5.4",
+		"notiflix": "^3.2.8",
+		"notyf": "^3.10.0"
+	}
+}
